@@ -1,8 +1,6 @@
-# fmcg-financial-intelligence
-Comparative financial performance and forecasting analysis of three Indian consumer businesses using Power BI and Orange Data Mining.
 # FMCG Financial Intelligence
 
-### Comparative Financial Performance, Business Analysis and Forecasting
+### Comparative financial performance and forecasting analysis of three Indian consumer businesses using Power BI and Orange Data Mining.
 
 ## Project Overview
 
