@@ -1,55 +1,55 @@
 # FMCG Financial Intelligence
 
-### Comparative financial performance and forecasting analysis of three Indian consumer businesses using Power BI and Orange Data Mining.
+Financial analysis of three Indian consumer businesses, extending earlier qualitative industry research with data.
 
-## Project Overview
+| Company | Business | Reporting basis |
+|---|---|---|
+| Nestle India | Packaged foods and beverages | Standalone |
+| Dodla Dairy | Dairy and value-added products | Consolidated |
+| Dangee Dums | Bakery and confectionery | Standalone |
 
-This project revisits an earlier FMCG industry research study and extends it through quantitative financial analysis and business intelligence.
+They are compared as different business models, not as direct competitors.
 
-The study examines three Indian consumer businesses operating across different segments:
+## Questions
+1. How fast has each business grown since FY22?
+2. How have margins moved?
+3. What can a short quarterly history say about near-term revenue?
 
-- Nestlé India – Packaged Foods and Beverages
-- Dodla Dairy – Dairy Products
-- Dangee Dums – Bakery and Confectionery
+## Key findings
 
-The objective is to understand how these businesses have performed financially, identify trends in revenue and profitability, and explore their future outlook using data analytics.
+| Company | FY26 revenue (Rs crore) | H1 FY27 revenue growth | EBITDA margin, H1 FY26 to H1 FY27 |
+|---|---|---|---|
+| Nestle India | 23,155 | 22.6% | 21.7% to 23.9% |
+| Dodla Dairy | 4,125 | 18.2% | 8.7% to 5.4% |
+| Dangee Dums | 28.9 | 12.8% | 18.5% to 17.1% |
 
-## Objectives
+- Dodla's FY26 profit after tax rose slightly although profit before tax fell from Rs 356 crore to Rs 281 crore, because the tax charge was much lower.
+- Dangee Dums made a net loss in each year from FY22 to FY26.
 
-- Analyse historical revenue and profitability trends.
-- Evaluate operating and net profit margins.
-- Compare business performance across different consumer sectors.
-- Identify important financial trends and business challenges.
-- Explore time-series forecasting using Orange Data Mining.
-- Present findings through interactive Power BI dashboards.
+<!-- Add after building the dashboard (remove these comment marks):
+## Dashboard
+![Overview](images/page1.png)
+![Company deep dive](images/page2.png)
+![Forecast](images/page3.png)
+-->
 
-## Tools and Technologies
+<!-- Add your research observations (remove these comment marks):
+## From research to numbers
+-->
 
-- Microsoft Excel
-- Power BI
-- Power Query
-- DAX
-- Orange Data Mining
+## Method
+- Annual data FY22-FY26 and quarterly data to September 2026.
+- EBITDA here is revenue minus operating expenses, excluding other income.
+- Four simple forecasting methods are compared on the last four quarters using MAPE.
 
-## Methodology
+## Limitations
+- Nestle changed its financial year. FY22 and FY23 are calendar years 2021 and 2022. FY24 is rebuilt as 12 months for revenue and profit after tax only.
+- Figures come mainly from Screener.in, with two Nestle quarters from Business Today.
+- Forecasts use 13-15 quarters per company and are indicative only.
 
-Financial information is collected from company annual reports, investor presentations and official financial disclosures. Data is cleaned, standardised and organised before being analysed.
+## Files
+- `data/` Excel workbook (with source links) and quarterly CSV
+- `powerbi/` DAX measures
 
-The project distinguishes between standalone and consolidated reporting, and documents differences in reporting periods and units.
-
-## Repository Structure
-
-- `data/` – Financial datasets and source register
-- `powerbi/` – Power BI dashboard and screenshots
-- `orange-forecasting/` – Forecasting workflows and outputs
-- `research/` – Background research and company profiles
-
-## Disclaimer
-
-The three businesses operate in different segments and are not direct competitors. Comparisons are intended to examine financial performance and business models, not market share or direct competitive positioning.
-
-All financial figures should be interpreted according to their reporting basis and period. Forecasts are estimates and not guaranteed outcomes.
-
-## Project Status
-
-In Progress.
+## Tools
+Excel, Power BI

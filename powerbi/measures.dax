@@ -1,0 +1,16 @@
+-- Create these one at a time in Power BI.
+
+-- New table (2)
+Company = DISTINCT(tbl_Annual[Company])
+Year = DISTINCT(tbl_Annual[FY])
+
+-- New measure (5)
+Revenue Cr = SUM(tbl_Annual[Revenue_Cr])
+
+EBITDA Margin = DIVIDE(SUM(tbl_Annual[EBITDA_Cr]), CALCULATE(SUM(tbl_Annual[Revenue_Cr]), NOT ISBLANK(tbl_Annual[EBITDA_Cr])))
+
+PAT Margin = DIVIDE(SUM(tbl_Annual[PAT_Cr]), SUM(tbl_Annual[Revenue_Cr]))
+
+Revenue Index = AVERAGE(tbl_Ratios[Revenue_Index_FY22=100])
+
+Revenue Growth = AVERAGE(tbl_Ratios[Revenue_Growth])
